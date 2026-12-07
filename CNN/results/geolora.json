@@ -1,0 +1,276 @@
+{
+  "method": "GeoLoRA",
+  "lr": 0.001,
+  "rank_init": 8,
+  "tau": 0.15,
+  "coeff_steps": 50,
+  "seed": 0,
+  "ranks": {
+    "conv1": 20,
+    "layer1.0.conv1": 23,
+    "layer1.0.conv2": 22,
+    "layer1.1.conv1": 3,
+    "layer1.1.conv2": 21,
+    "layer2.0.conv1": 3,
+    "layer2.0.conv2": 35,
+    "layer2.0.downsample.0": 20,
+    "layer2.1.conv1": 4,
+    "layer2.1.conv2": 35,
+    "layer3.0.conv1": 6,
+    "layer3.0.conv2": 8,
+    "layer3.0.downsample.0": 6,
+    "layer3.1.conv1": 5,
+    "layer3.1.conv2": 7,
+    "layer4.0.conv1": 6,
+    "layer4.0.conv2": 6,
+    "layer4.0.downsample.0": 8,
+    "layer4.1.conv1": 7,
+    "layer4.1.conv2": 5
+  },
+  "trainable_params": 336492,
+  "cifar_test": 91.84,
+  "imagenet_top1": 44.716,
+  "imagenet_top5": 69.47,
+  "geometry": [
+    {
+      "layer": "conv1",
+      "shape": [
+        64,
+        147
+      ],
+      "rel_change": 0.10658229791587713,
+      "rank90": 16,
+      "rank90_frac": 0.25,
+      "overlap": 0.12338685892189233,
+      "overlap_random": 0.109375
+    },
+    {
+      "layer": "layer1.0.conv1",
+      "shape": [
+        64,
+        576
+      ],
+      "rel_change": 0.1237795750755358,
+      "rank90": 19,
+      "rank90_frac": 0.296875,
+      "overlap": 0.285991662606034,
+      "overlap_random": 0.109375
+    },
+    {
+      "layer": "layer1.0.conv2",
+      "shape": [
+        64,
+        576
+      ],
+      "rel_change": 0.1465052158957544,
+      "rank90": 17,
+      "rank90_frac": 0.265625,
+      "overlap": 0.24854990841847346,
+      "overlap_random": 0.109375
+    },
+    {
+      "layer": "layer1.1.conv1",
+      "shape": [
+        64,
+        576
+      ],
+      "rel_change": 0.015439165619442464,
+      "rank90": 2,
+      "rank90_frac": 0.03125,
+      "overlap": 0.11657291361592233,
+      "overlap_random": 0.109375
+    },
+    {
+      "layer": "layer1.1.conv2",
+      "shape": [
+        64,
+        576
+      ],
+      "rel_change": 0.15300041847595428,
+      "rank90": 18,
+      "rank90_frac": 0.28125,
+      "overlap": 0.19891602125271565,
+      "overlap_random": 0.109375
+    },
+    {
+      "layer": "layer2.0.conv1",
+      "shape": [
+        128,
+        576
+      ],
+      "rel_change": 0.014687927026903221,
+      "rank90": 2,
+      "rank90_frac": 0.015625,
+      "overlap": 0.13603446793458376,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer2.0.conv2",
+      "shape": [
+        128,
+        1152
+      ],
+      "rel_change": 0.21134235507393215,
+      "rank90": 29,
+      "rank90_frac": 0.2265625,
+      "overlap": 0.15855328008587086,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer2.0.downsample.0",
+      "shape": [
+        128,
+        64
+      ],
+      "rel_change": 0.20013253738275272,
+      "rank90": 17,
+      "rank90_frac": 0.265625,
+      "overlap": 0.1519599495848483,
+      "overlap_random": 0.0546875
+    },
+    {
+      "layer": "layer2.1.conv1",
+      "shape": [
+        128,
+        1152
+      ],
+      "rel_change": 0.026557359709594525,
+      "rank90": 3,
+      "rank90_frac": 0.0234375,
+      "overlap": 0.06436294275753034,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer2.1.conv2",
+      "shape": [
+        128,
+        1152
+      ],
+      "rel_change": 0.2523164902684748,
+      "rank90": 30,
+      "rank90_frac": 0.234375,
+      "overlap": 0.16898365223708825,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer3.0.conv1",
+      "shape": [
+        256,
+        1152
+      ],
+      "rel_change": 0.018090117024895477,
+      "rank90": 4,
+      "rank90_frac": 0.015625,
+      "overlap": 0.14691363423490908,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer3.0.conv2",
+      "shape": [
+        256,
+        2304
+      ],
+      "rel_change": 0.020944718076789517,
+      "rank90": 6,
+      "rank90_frac": 0.0234375,
+      "overlap": 0.15610883613401103,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer3.0.downsample.0",
+      "shape": [
+        256,
+        128
+      ],
+      "rel_change": 0.06147860925254118,
+      "rank90": 5,
+      "rank90_frac": 0.0390625,
+      "overlap": 0.06333446411796803,
+      "overlap_random": 0.05078125
+    },
+    {
+      "layer": "layer3.1.conv1",
+      "shape": [
+        256,
+        2304
+      ],
+      "rel_change": 0.025739299680351286,
+      "rank90": 3,
+      "rank90_frac": 0.01171875,
+      "overlap": 0.18899707215482892,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer3.1.conv2",
+      "shape": [
+        256,
+        2304
+      ],
+      "rel_change": 0.031015685576878605,
+      "rank90": 5,
+      "rank90_frac": 0.01953125,
+      "overlap": 0.15954816796710405,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer4.0.conv1",
+      "shape": [
+        512,
+        2304
+      ],
+      "rel_change": 0.01893503981448969,
+      "rank90": 5,
+      "rank90_frac": 0.009765625,
+      "overlap": 0.13835967145959427,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer4.0.conv2",
+      "shape": [
+        512,
+        4608
+      ],
+      "rel_change": 0.024081044120075053,
+      "rank90": 5,
+      "rank90_frac": 0.009765625,
+      "overlap": 0.2204705661996298,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer4.0.downsample.0",
+      "shape": [
+        512,
+        256
+      ],
+      "rel_change": 0.046977471498334145,
+      "rank90": 6,
+      "rank90_frac": 0.0234375,
+      "overlap": 0.06699872730519234,
+      "overlap_random": 0.05078125
+    },
+    {
+      "layer": "layer4.1.conv1",
+      "shape": [
+        512,
+        4608
+      ],
+      "rel_change": 0.01615204507892764,
+      "rank90": 5,
+      "rank90_frac": 0.009765625,
+      "overlap": 0.1530770684764441,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer4.1.conv2",
+      "shape": [
+        512,
+        4608
+      ],
+      "rel_change": 0.019235141796815035,
+      "rank90": 4,
+      "rank90_frac": 0.0078125,
+      "overlap": 0.13440390299645336,
+      "overlap_random": 0.1015625
+    }
+  ]
+}

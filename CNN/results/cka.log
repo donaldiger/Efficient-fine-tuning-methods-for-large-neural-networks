@@ -1,0 +1,6 @@
+stem {'FFT': 0.991, 'LoRA': 1.0}
+layer1 {'FFT': 0.913, 'LoRA': 0.979}
+layer2 {'FFT': 0.919, 'LoRA': 0.943}
+layer3 {'FFT': 0.876, 'LoRA': 0.895}
+layer4 {'FFT': 0.592, 'LoRA': 0.698}
+pooled {'FFT': 0.542, 'LoRA': 0.665}

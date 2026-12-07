@@ -1,0 +1,9 @@
+/Users/mathisvernier/PRL/Efficient-fine-tuning-methods-for-large-neural-networks/CNN/umap_mid.py:64: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  reducer = umap.UMAP(n_neighbors=15, min_dist=0.1, random_state=0).fit(
+/Users/mathisvernier/PRL/Efficient-fine-tuning-methods-for-large-neural-networks/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/Users/mathisvernier/PRL/Efficient-fine-tuning-methods-for-large-neural-networks/CNN/umap_mid.py:64: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  reducer = umap.UMAP(n_neighbors=15, min_dist=0.1, random_state=0).fit(
+/Users/mathisvernier/PRL/Efficient-fine-tuning-methods-for-large-neural-networks/.venv/lib/python3.12/site-packages/umap/umap_.py:3099: UserWarning: n_jobs value -1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+Saved /Users/mathisvernier/PRL/Efficient-fine-tuning-methods-for-large-neural-networks/CNN/results/umap_mid.png

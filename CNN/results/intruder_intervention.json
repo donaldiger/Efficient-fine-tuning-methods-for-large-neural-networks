@@ -1,0 +1,120 @@
+{
+ "k": 10,
+ "eps": 0.5,
+ "intruders": {
+  "layer2.0.conv1": [
+   7
+  ],
+  "layer2.0.downsample.0": [
+   0
+  ],
+  "layer3.0.conv2": [
+   4
+  ],
+  "layer3.0.downsample.0": [
+   0,
+   7,
+   8
+  ],
+  "layer3.1.conv2": [
+   8
+  ],
+  "layer4.0.conv1": [
+   1,
+   3,
+   8
+  ],
+  "layer4.0.conv2": [
+   1,
+   2,
+   4
+  ],
+  "layer4.1.conv1": [
+   9
+  ]
+ },
+ "control": {
+  "layer2.0.conv1": [
+   6
+  ],
+  "layer2.0.downsample.0": [
+   1
+  ],
+  "layer3.0.conv2": [
+   3
+  ],
+  "layer3.0.downsample.0": [
+   1,
+   6,
+   9
+  ],
+  "layer3.1.conv2": [
+   7
+  ],
+  "layer4.0.conv1": [
+   0,
+   2,
+   7
+  ],
+  "layer4.0.conv2": [
+   0,
+   3,
+   5
+  ],
+  "layer4.1.conv1": [
+   8
+  ]
+ },
+ "cifar": {
+  "LoRA unmodified": 95.32999992370605,
+  "FFT unmodified": 95.50999999046326,
+  "LoRA intruders lambda=0.0": 80.52999973297119,
+  "LoRA control lambda=0.0": 43.45000088214874,
+  "FFT same positions lambda=0.0": 84.79999899864197,
+  "LoRA intruders lambda=0.25": 88.81000280380249,
+  "LoRA control lambda=0.25": 75.91999769210815,
+  "FFT same positions lambda=0.25": 91.32000207901001,
+  "LoRA intruders lambda=0.5": 93.01000237464905,
+  "LoRA control lambda=0.5": 90.35000205039978,
+  "FFT same positions lambda=0.5": 94.06999945640564,
+  "LoRA intruders lambda=0.75": 94.8199987411499,
+  "LoRA control lambda=0.75": 94.34000253677368,
+  "FFT same positions lambda=0.75": 95.1799988746643,
+  "LoRA intruders layer2 only lambda=0": 93.01000237464905,
+  "LoRA control layer2 only lambda=0": 89.06999826431274,
+  "LoRA intruders layer3 only lambda=0": 94.41999793052673,
+  "LoRA control layer3 only lambda=0": 94.59999799728394,
+  "LoRA intruders layer4 only lambda=0": 90.52000045776367,
+  "LoRA control layer4 only lambda=0": 38.15000057220459
+ },
+ "imagenet_10k": {
+  "Pretrained": 69.42999958992004,
+  "LoRA unmodified": 48.510000109672546,
+  "FFT unmodified": 36.6100013256073,
+  "LoRA intruders lambda=0.0": 38.47000002861023,
+  "LoRA control lambda=0.0": 2.72000003606081,
+  "FFT same positions lambda=0.0": 18.019999563694,
+  "LoRA intruders lambda=0.25": 45.32000124454498,
+  "LoRA control lambda=0.25": 13.54999989271164,
+  "FFT same positions lambda=0.25": 27.390000224113464,
+  "LoRA intruders lambda=0.5": 49.61999952793121,
+  "LoRA control lambda=0.5": 33.399999141693115,
+  "FFT same positions lambda=0.5": 33.36000144481659,
+  "LoRA intruders lambda=0.75": 50.62999725341797,
+  "LoRA control lambda=0.75": 44.690001010894775,
+  "FFT same positions lambda=0.75": 35.7699990272522,
+  "LoRA intruders layer2 only lambda=0": 44.850000739097595,
+  "LoRA control layer2 only lambda=0": 35.13000011444092,
+  "LoRA intruders layer3 only lambda=0": 47.90999889373779,
+  "LoRA control layer3 only lambda=0": 47.17999994754791,
+  "LoRA intruders layer4 only lambda=0": 43.16000044345856,
+  "LoRA control layer4 only lambda=0": 4.149999842047691
+ },
+ "imagenet_50k": {
+  "LoRA unmodified": 48.739999532699585,
+  "LoRA intruders lambda=0.0": 38.80600035190582,
+  "LoRA control lambda=0.0": 2.6820000261068344,
+  "LoRA intruders lambda=0.75": 50.90000033378601,
+  "LoRA control lambda=0.75": 45.0980007648468
+ }
+}

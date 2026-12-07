@@ -1,0 +1,251 @@
+{
+  "method": "FFT",
+  "lr": 0.001,
+  "seed": 0,
+  "trainable_params": 11172042,
+  "cifar_test": 95.51,
+  "imagenet_top1": 36.902,
+  "imagenet_top5": 61.734,
+  "geometry": [
+    {
+      "layer": "conv1",
+      "shape": [
+        64,
+        147
+      ],
+      "rel_change": 0.02426825137104893,
+      "rank90": 5,
+      "rank90_frac": 0.078125,
+      "overlap": 0.14658980899602816,
+      "overlap_random": 0.109375
+    },
+    {
+      "layer": "layer1.0.conv1",
+      "shape": [
+        64,
+        576
+      ],
+      "rel_change": 0.037431430635502215,
+      "rank90": 14,
+      "rank90_frac": 0.21875,
+      "overlap": 0.22696442973117242,
+      "overlap_random": 0.109375
+    },
+    {
+      "layer": "layer1.0.conv2",
+      "shape": [
+        64,
+        576
+      ],
+      "rel_change": 0.05784623849088807,
+      "rank90": 17,
+      "rank90_frac": 0.265625,
+      "overlap": 0.2112584519016377,
+      "overlap_random": 0.109375
+    },
+    {
+      "layer": "layer1.1.conv1",
+      "shape": [
+        64,
+        576
+      ],
+      "rel_change": 0.05478644540512975,
+      "rank90": 20,
+      "rank90_frac": 0.3125,
+      "overlap": 0.16823462599304434,
+      "overlap_random": 0.109375
+    },
+    {
+      "layer": "layer1.1.conv2",
+      "shape": [
+        64,
+        576
+      ],
+      "rel_change": 0.055678787573679556,
+      "rank90": 25,
+      "rank90_frac": 0.390625,
+      "overlap": 0.2082833305917814,
+      "overlap_random": 0.109375
+    },
+    {
+      "layer": "layer2.0.conv1",
+      "shape": [
+        128,
+        576
+      ],
+      "rel_change": 0.0486008903640404,
+      "rank90": 34,
+      "rank90_frac": 0.265625,
+      "overlap": 0.12334750404306156,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer2.0.conv2",
+      "shape": [
+        128,
+        1152
+      ],
+      "rel_change": 0.04958223784353641,
+      "rank90": 49,
+      "rank90_frac": 0.3828125,
+      "overlap": 0.20728545276387073,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer2.0.downsample.0",
+      "shape": [
+        128,
+        64
+      ],
+      "rel_change": 0.05288609829431421,
+      "rank90": 20,
+      "rank90_frac": 0.3125,
+      "overlap": 0.14506404316606622,
+      "overlap_random": 0.0546875
+    },
+    {
+      "layer": "layer2.1.conv1",
+      "shape": [
+        128,
+        1152
+      ],
+      "rel_change": 0.05249438556948653,
+      "rank90": 52,
+      "rank90_frac": 0.40625,
+      "overlap": 0.12750502540280573,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer2.1.conv2",
+      "shape": [
+        128,
+        1152
+      ],
+      "rel_change": 0.056776737508392544,
+      "rank90": 50,
+      "rank90_frac": 0.390625,
+      "overlap": 0.18455331163326422,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer3.0.conv1",
+      "shape": [
+        256,
+        1152
+      ],
+      "rel_change": 0.0464226714246154,
+      "rank90": 81,
+      "rank90_frac": 0.31640625,
+      "overlap": 0.1830930848444284,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer3.0.conv2",
+      "shape": [
+        256,
+        2304
+      ],
+      "rel_change": 0.04797136372429275,
+      "rank90": 106,
+      "rank90_frac": 0.4140625,
+      "overlap": 0.16096580057531004,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer3.0.downsample.0",
+      "shape": [
+        256,
+        128
+      ],
+      "rel_change": 0.04101241702153187,
+      "rank90": 46,
+      "rank90_frac": 0.359375,
+      "overlap": 0.08409618740955416,
+      "overlap_random": 0.05078125
+    },
+    {
+      "layer": "layer3.1.conv1",
+      "shape": [
+        256,
+        2304
+      ],
+      "rel_change": 0.0575628168417726,
+      "rank90": 101,
+      "rank90_frac": 0.39453125,
+      "overlap": 0.1403306538465117,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer3.1.conv2",
+      "shape": [
+        256,
+        2304
+      ],
+      "rel_change": 0.05779337143975218,
+      "rank90": 100,
+      "rank90_frac": 0.390625,
+      "overlap": 0.22170453036804125,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer4.0.conv1",
+      "shape": [
+        512,
+        2304
+      ],
+      "rel_change": 0.049730144696658325,
+      "rank90": 152,
+      "rank90_frac": 0.296875,
+      "overlap": 0.15188158556855658,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer4.0.conv2",
+      "shape": [
+        512,
+        4608
+      ],
+      "rel_change": 0.05164552287415765,
+      "rank90": 156,
+      "rank90_frac": 0.3046875,
+      "overlap": 0.17787613479610748,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer4.0.downsample.0",
+      "shape": [
+        512,
+        256
+      ],
+      "rel_change": 0.037727305060257094,
+      "rank90": 69,
+      "rank90_frac": 0.26953125,
+      "overlap": 0.06694800894704633,
+      "overlap_random": 0.05078125
+    },
+    {
+      "layer": "layer4.1.conv1",
+      "shape": [
+        512,
+        4608
+      ],
+      "rel_change": 0.042125931323941046,
+      "rank90": 101,
+      "rank90_frac": 0.197265625,
+      "overlap": 0.15646289889935927,
+      "overlap_random": 0.1015625
+    },
+    {
+      "layer": "layer4.1.conv2",
+      "shape": [
+        512,
+        4608
+      ],
+      "rel_change": 0.04853028630031993,
+      "rank90": 29,
+      "rank90_frac": 0.056640625,
+      "overlap": 0.16052888754099454,
+      "overlap_random": 0.1015625
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+batch 0, 4 s
+batch 40, 99 s
+batch 80, 193 s
+batch 120, 286 s
+batch 160, 378 s
+batch 200, 470 s
+batch 240, 568 s
+batch 280, 659 s
+batch 320, 776 s
+batch 360, 870 s
+
+model            all  with CIFAR cp   without  same group   top-5
+Pretrained     69.75          76.99     67.81       95.62   89.08
+FFT            36.90          44.51     34.86       88.32   61.73
+LoRA           48.74          57.72     46.32       91.02   73.92
+done in 936 s

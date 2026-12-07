@@ -1,0 +1,44 @@
+{
+  "from_scratch_cifar_test": 80.99,
+  "pretrained_imagenet_top1": 69.75,
+  "fft": {
+    "cifar_test": 95.51,
+    "imagenet_top1": 36.902,
+    "imagenet_top5": 61.734,
+    "trainable_params": 11172042
+  },
+  "lora": {
+    "cifar_test": 95.33,
+    "imagenet_top1": 48.74,
+    "imagenet_top5": 73.918,
+    "trainable_params": 292514
+  },
+  "geolora": {
+    "cifar_test": 91.84,
+    "imagenet_top1": 44.716,
+    "imagenet_top5": 69.47,
+    "trainable_params": 336492,
+    "ranks": {
+      "conv1": 20,
+      "layer1.0.conv1": 23,
+      "layer1.0.conv2": 22,
+      "layer1.1.conv1": 3,
+      "layer1.1.conv2": 21,
+      "layer2.0.conv1": 3,
+      "layer2.0.conv2": 35,
+      "layer2.0.downsample.0": 20,
+      "layer2.1.conv1": 4,
+      "layer2.1.conv2": 35,
+      "layer3.0.conv1": 6,
+      "layer3.0.conv2": 8,
+      "layer3.0.downsample.0": 6,
+      "layer3.1.conv1": 5,
+      "layer3.1.conv2": 7,
+      "layer4.0.conv1": 6,
+      "layer4.0.conv2": 6,
+      "layer4.0.downsample.0": 8,
+      "layer4.1.conv1": 7,
+      "layer4.1.conv2": 5
+    }
+  }
+}

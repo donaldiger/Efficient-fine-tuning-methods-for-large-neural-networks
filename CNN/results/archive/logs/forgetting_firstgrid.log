@@ -1,0 +1,84 @@
+5120
+10240
+15360
+20480
+25600
+30720
+35840
+40960
+46080
+{
+ "head_top1_50k": {
+  "Pretrained": 69.75399851799011,
+  "FFT": 36.90199851989746,
+  "LoRA": 48.739999532699585,
+  "GeoLoRA": 44.7160005569458
+ },
+ "variants_10k": {
+  "Pretrained full": 69.43,
+  "FFT full": 36.61,
+  "FFT swap conv1": 68.97,
+  "FFT swap layer1": 53.81,
+  "FFT swap layer2": 40.66,
+  "FFT swap layer3": 65.25,
+  "FFT swap layer4": 61.38,
+  "LoRA full": 48.51,
+  "LoRA swap conv1": 69.3,
+  "LoRA swap layer1": 67.13,
+  "LoRA swap layer2": 61.44,
+  "LoRA swap layer3": 67.87,
+  "LoRA swap layer4": 66.08,
+  "GeoLoRA full": 43.99,
+  "GeoLoRA swap conv1": 67.78,
+  "GeoLoRA swap layer1": 56.71,
+  "GeoLoRA swap layer2": 52.16,
+  "GeoLoRA swap layer3": 69.14,
+  "GeoLoRA swap layer4": 68.6,
+  "FFT rank 2": 44.58,
+  "FFT scaled 2": 60.05,
+  "FFT rank 8": 42.54,
+  "FFT scaled 8": 51.89,
+  "FFT rank 32": 37.81,
+  "FFT scaled 32": 42.27
+ },
+ "cka": {
+  "Pretrained": {
+   "layer1": 0.9999999999999988,
+   "layer2": 1.0000000000000004,
+   "layer3": 1.0000000000000009,
+   "layer4": 1.0000000000000002
+  },
+  "FFT": {
+   "layer1": 0.9070173974821001,
+   "layer2": 0.8978921359169991,
+   "layer3": 0.8262399187666754,
+   "layer4": 0.5306808901918365
+  },
+  "LoRA": {
+   "layer1": 0.9770236972157189,
+   "layer2": 0.9291688526655111,
+   "layer3": 0.8834029696805138,
+   "layer4": 0.6540568934862154
+  },
+  "GeoLoRA": {
+   "layer1": 0.8822896210879789,
+   "layer2": 0.8975400315716511,
+   "layer3": 0.8485570790345616,
+   "layer4": 0.6454342220707197
+  }
+ },
+ "head_agreement_cosine": {
+  "Pretrained": 1.0,
+  "FFT": 0.7801390886306763,
+  "LoRA": 0.8483067154884338,
+  "GeoLoRA": 0.8343265056610107
+ }
+}
+0 Pretrained 65.75999855995178 0.001 69.84000205993652
+0 FFT 48.87000024318695 0.001 36.59000098705292
+0 LoRA 53.97999882698059 0.001 48.23000133037567
+0 GeoLoRA 52.36999988555908 0.001 44.15000081062317
+1 Pretrained 65.13000130653381 0.001 69.8199987411499
+1 FFT 49.559998512268066 0.001 36.640000343322754
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
