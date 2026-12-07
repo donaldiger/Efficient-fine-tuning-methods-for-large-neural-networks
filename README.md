@@ -37,3 +37,8 @@ first use. Keep the Mac plugged in with Low Power Mode off.
 intruders, CKA) · training scripts · analyses: `compare.py`, `forgetting.py`, `intruders.py`,
 `intruder_intervention.py`, `class_map.py`, `predictions.py`, `cka.py`, `umap_mid.py` · `CNN/results/` models and
 numbers · `CNN/results/archive/` superseded runs (see its README) · `CNN/figures/` report figures.
+
+## Note on usage of AI
+
+Claude code was used for debugging and some code implementation while all the experimental design and analysis was strictly done without the usage of any AI tools
+
